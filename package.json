@@ -30,7 +30,7 @@
 		"LICENSE"
 	],
 	"dependencies": {
-		"@wordpress/dataviews": "^4.0.0"
+		"@wordpress/dataviews": "^22.1.0"
 	},
 	"devDependencies": {
 		"@wordpress/scripts": "^30.0.0"
