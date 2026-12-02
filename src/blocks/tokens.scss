@@ -1,0 +1,98 @@
+// Shared look for all Ekmusta blocks. Themes can override any --ekmusta-* variable.
+@mixin ekmusta-tokens {
+	--ekmusta-accent: var(--ekmusta-brand, var(--wp--preset--color--brand, #2457e6));
+	--ekmusta-accent-ink: var(--ekmusta-brand-ink, #ffffff);
+	--ekmusta-accent-soft: color-mix(in srgb, var(--ekmusta-accent) 9%, #ffffff);
+	--ekmusta-ink: #0f172a;
+	--ekmusta-ink-2: #334155;
+	--ekmusta-muted: #64748b;
+	--ekmusta-line: #e5e9f0;
+	--ekmusta-soft: #f7f9fc;
+	--ekmusta-surface: #ffffff;
+	--ekmusta-good: #0f7a55;
+	--ekmusta-good-soft: #e8f6ef;
+	--ekmusta-warn: #b45309;
+	--ekmusta-bad: #b91c1c;
+	--ekmusta-radius: 14px;
+	--ekmusta-radius-sm: 9px;
+	--ekmusta-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -12px rgba(15, 23, 42, 0.18);
+	--ekmusta-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+	box-sizing: border-box;
+	color: var(--ekmusta-ink);
+	font-size: 15px;
+	line-height: 1.5;
+
+	*,
+	*::before,
+	*::after {
+		box-sizing: border-box;
+	}
+
+	[hidden] {
+		display: none !important;
+	}
+}
+
+@mixin ekmusta-button {
+	.ekmusta-btn {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: 8px;
+		min-height: 44px;
+		padding: 10px 20px;
+		border-radius: var(--ekmusta-radius-sm);
+		border: 1px solid transparent;
+		font: inherit;
+		font-weight: 650;
+		font-size: 0.95rem;
+		line-height: 1.2;
+		text-decoration: none;
+		cursor: pointer;
+		white-space: nowrap;
+		transition: background-color 0.15s ease, opacity 0.15s ease, transform 0.1s ease;
+
+		&:active:not(:disabled) {
+			transform: translateY(1px);
+		}
+
+		&:disabled {
+			cursor: not-allowed;
+			opacity: 1;
+			background: #f1f5f9;
+			border-color: #e2e8f0;
+			color: #94a3b8;
+			box-shadow: none;
+		}
+
+		&:focus-visible {
+			outline: 3px solid color-mix(in srgb, var(--ekmusta-accent) 45%, transparent);
+			outline-offset: 2px;
+		}
+	}
+
+	.ekmusta-btn--primary {
+		background: var(--ekmusta-accent);
+		color: var(--ekmusta-accent-ink) !important;
+
+		&:hover:not(:disabled) {
+			background: color-mix(in srgb, var(--ekmusta-accent) 86%, #000000);
+		}
+
+		&:disabled {
+			background: #f1f5f9;
+			color: #94a3b8 !important;
+		}
+	}
+
+	.ekmusta-btn--ghost {
+		background: var(--ekmusta-surface);
+		color: var(--ekmusta-ink) !important;
+		border-color: var(--ekmusta-line);
+
+		&:hover:not(:disabled) {
+			border-color: color-mix(in srgb, var(--ekmusta-accent) 40%, var(--ekmusta-line));
+		}
+	}
+}

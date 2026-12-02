@@ -1,0 +1,756 @@
+@use "../tokens" as *;
+
+.ekmusta-matrix-wrapper {
+	@include ekmusta-tokens;
+	@include ekmusta-button;
+
+	container-type: inline-size;
+	width: 100%;
+	min-width: 0;
+	background: var(--ekmusta-surface);
+	border: 1px solid var(--ekmusta-line);
+	border-radius: var(--ekmusta-radius);
+	box-shadow: var(--ekmusta-shadow);
+	overflow: hidden;
+
+	/* Locked notice for shoppers without a trade account */
+	&.is-locked {
+		box-shadow: none;
+		background: var(--ekmusta-accent-soft);
+		border-color: color-mix(in srgb, var(--ekmusta-accent) 22%, transparent);
+	}
+
+	.ekmusta-login-notice {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 14px 16px;
+		padding: 16px 18px;
+
+		&__icon {
+			flex: 0 0 40px;
+			height: 40px;
+			border-radius: 10px;
+			display: grid;
+			place-items: center;
+			background: var(--ekmusta-surface);
+			color: var(--ekmusta-accent);
+
+			svg {
+				width: 20px;
+				height: 20px;
+			}
+		}
+
+		&__text {
+			flex: 1 1 220px;
+			display: grid;
+			gap: 2px;
+			font-size: 0.92rem;
+			color: var(--ekmusta-ink-2);
+
+			strong {
+				color: var(--ekmusta-ink);
+				font-size: 0.98rem;
+			}
+		}
+	}
+
+	/* Header */
+	.ekmusta-matrix-head {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+		padding: 14px 18px;
+		border-bottom: 1px solid var(--ekmusta-line);
+		background: var(--ekmusta-soft);
+	}
+
+	.ekmusta-matrix-title {
+		font-weight: 700;
+		font-size: 0.95rem;
+		color: var(--ekmusta-ink);
+	}
+
+	.ekmusta-matrix-moq {
+		font-size: 0.8rem;
+		font-weight: 600;
+		color: var(--ekmusta-accent);
+		background: var(--ekmusta-accent-soft);
+		border-radius: 999px;
+		padding: 3px 10px;
+	}
+
+	/* Rows */
+	.ekmusta-matrix-rows {
+		display: grid;
+	}
+
+	.ekmusta-matrix-row {
+		display: grid;
+		grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) auto minmax(84px, 0.7fr);
+		align-items: center;
+		gap: 16px;
+		padding: 12px 18px;
+		border-bottom: 1px solid var(--ekmusta-line);
+		transition: background-color 0.15s ease;
+
+		&.is-active {
+			background: color-mix(in srgb, var(--ekmusta-accent) 4%, var(--ekmusta-surface));
+		}
+
+		&.is-out {
+			opacity: 0.55;
+		}
+	}
+
+	.ekmusta-matrix-row--head {
+		padding-top: 10px;
+		padding-bottom: 10px;
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		color: var(--ekmusta-muted);
+	}
+
+	.ekmusta-cell-item {
+		display: grid;
+		gap: 2px;
+		min-width: 0;
+	}
+
+	.ekmusta-variant-label {
+		font-weight: 600;
+		font-size: 0.95rem;
+		color: var(--ekmusta-ink);
+		overflow-wrap: anywhere;
+	}
+
+	.ekmusta-sku {
+		font-family: var(--ekmusta-font-mono);
+		font-size: 0.75rem;
+		color: var(--ekmusta-muted);
+	}
+
+	.ekmusta-cell-price {
+		display: grid;
+		gap: 2px;
+	}
+
+	.ekmusta-price-now {
+		font-weight: 750;
+		font-size: 1rem;
+		color: var(--ekmusta-ink);
+		font-variant-numeric: tabular-nums;
+	}
+
+	.ekmusta-price-meta {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 6px;
+		font-size: 0.78rem;
+	}
+
+	.ekmusta-price-was {
+		color: var(--ekmusta-muted);
+	}
+
+	.ekmusta-save {
+		font-weight: 700;
+		color: var(--ekmusta-good);
+		background: var(--ekmusta-good-soft);
+		border-radius: 999px;
+		padding: 1px 7px;
+	}
+
+	.ekmusta-col-qty {
+		justify-self: center;
+	}
+
+	.ekmusta-col-total {
+		justify-self: end;
+		text-align: right;
+		font-weight: 650;
+		font-variant-numeric: tabular-nums;
+		color: var(--ekmusta-ink-2);
+	}
+
+	/* Stepper */
+	.ekmusta-qty-stepper {
+		display: inline-flex;
+		align-items: stretch;
+		height: 40px;
+		border: 1px solid var(--ekmusta-line);
+		border-radius: var(--ekmusta-radius-sm);
+		background: var(--ekmusta-surface);
+		overflow: hidden;
+
+		&:focus-within {
+			border-color: var(--ekmusta-accent);
+			box-shadow: 0 0 0 3px color-mix(in srgb, var(--ekmusta-accent) 18%, transparent);
+		}
+
+		input {
+			width: 52px;
+			border: 0 !important;
+			border-left: 1px solid var(--ekmusta-line) !important;
+			border-right: 1px solid var(--ekmusta-line) !important;
+			border-radius: 0 !important;
+			box-shadow: none !important;
+			background: transparent !important;
+			text-align: center;
+			font: inherit;
+			font-weight: 650;
+			font-variant-numeric: tabular-nums;
+			color: var(--ekmusta-ink);
+			padding: 0 !important;
+			margin: 0 !important;
+			min-height: 0 !important;
+			height: auto !important;
+			-moz-appearance: textfield;
+
+			&::-webkit-outer-spin-button,
+			&::-webkit-inner-spin-button {
+				-webkit-appearance: none;
+				margin: 0;
+			}
+
+			&:focus {
+				outline: none;
+			}
+		}
+	}
+
+	.ekmusta-step-btn {
+		width: 38px;
+		border: 0;
+		padding: 0;
+		margin: 0;
+		background: transparent;
+		color: var(--ekmusta-ink-2);
+		font-size: 1.1rem;
+		line-height: 1;
+		cursor: pointer;
+
+		&:hover:not(:disabled) {
+			background: var(--ekmusta-soft);
+			color: var(--ekmusta-accent);
+		}
+
+		&:disabled {
+			cursor: not-allowed;
+			opacity: 0.4;
+		}
+	}
+
+	/* Footer */
+	.ekmusta-matrix-footer {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		gap: 14px 20px;
+		padding: 14px 18px;
+		background: var(--ekmusta-soft);
+	}
+
+	.ekmusta-moq-status {
+		flex: 1 1 240px;
+		min-width: 0;
+		display: grid;
+		gap: 7px;
+	}
+
+	.ekmusta-moq-bar {
+		height: 6px;
+		border-radius: 999px;
+		background: var(--ekmusta-line);
+		overflow: hidden;
+
+		span {
+			display: block;
+			height: 100%;
+			width: 0;
+			border-radius: inherit;
+			background: var(--ekmusta-accent);
+			transition: width 0.25s ease, background-color 0.2s ease;
+		}
+
+		&.is-met span {
+			background: var(--ekmusta-good);
+		}
+	}
+
+	.ekmusta-moq-text {
+		display: flex;
+		align-items: baseline;
+		flex-wrap: wrap;
+		gap: 4px 10px;
+		font-size: 0.85rem;
+		color: var(--ekmusta-muted);
+
+		strong {
+			color: var(--ekmusta-ink);
+			font-variant-numeric: tabular-nums;
+		}
+	}
+
+	.ekmusta-link-btn {
+		border: 0;
+		background: none;
+		padding: 0;
+		font: inherit;
+		font-weight: 650;
+		color: var(--ekmusta-accent);
+		cursor: pointer;
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+
+	.ekmusta-matrix-actions {
+		display: flex;
+		align-items: center;
+		gap: 16px;
+		margin-left: auto;
+	}
+
+	.ekmusta-matrix-subtotal {
+		display: grid;
+		text-align: right;
+		line-height: 1.2;
+
+		span {
+			font-size: 0.75rem;
+			color: var(--ekmusta-muted);
+		}
+
+		strong {
+			font-size: 1.15rem;
+			font-variant-numeric: tabular-nums;
+		}
+	}
+
+	.ekmusta-matrix-msg {
+		margin: 0;
+		padding: 10px 18px;
+		font-size: 0.88rem;
+		font-weight: 600;
+		border-top: 1px solid var(--ekmusta-line);
+
+		&--error {
+			color: var(--ekmusta-bad);
+			background: #fef2f2;
+		}
+
+		&--success {
+			color: var(--ekmusta-good);
+			background: var(--ekmusta-good-soft);
+		}
+	}
+
+	/* One option (simple products): no column headings */
+	&.is-single {
+		.ekmusta-matrix-row--head {
+			display: none;
+		}
+	}
+
+	/* Narrow spaces (product page sidebars, phones): stack each row */
+	@container (max-width: 560px) {
+		.ekmusta-matrix-row--head {
+			display: none;
+		}
+
+		.ekmusta-matrix-row {
+			grid-template-columns: minmax(0, 1fr) auto;
+			grid-template-areas:
+				"item  qty"
+				"price total";
+			gap: 8px 14px;
+			padding: 14px 16px;
+		}
+
+		.ekmusta-cell-item {
+			grid-area: item;
+		}
+
+		.ekmusta-cell-price {
+			grid-area: price;
+		}
+
+		.ekmusta-col-qty {
+			grid-area: qty;
+			justify-self: end;
+		}
+
+		.ekmusta-col-total {
+			grid-area: total;
+			align-self: end;
+		}
+
+		.ekmusta-cell-price {
+			display: flex;
+			align-items: baseline;
+			flex-wrap: wrap;
+			gap: 4px 8px;
+		}
+
+		.ekmusta-matrix-head,
+		.ekmusta-matrix-footer {
+			padding-left: 16px;
+			padding-right: 16px;
+		}
+
+		.ekmusta-matrix-actions {
+			width: 100%;
+			justify-content: space-between;
+		}
+
+		.ekmusta-matrix-subtotal {
+			text-align: left;
+		}
+	}
+}
+
+/* Inside the catalogue pattern the row card already frames the grid. */
+.ekmusta-catalog-row .ekmusta-matrix-wrapper:not(.is-locked) {
+	box-shadow: none;
+}
+
+// Volume pricing strip (Pro quantity breaks)
+.ekmusta-breaks {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	margin: 0 0 14px;
+	padding: 10px 14px;
+	border-radius: 12px;
+	background: color-mix(in srgb, var(--ekmusta-accent) 7%, #fff);
+	border: 1px solid color-mix(in srgb, var(--ekmusta-accent) 18%, transparent);
+	font-size: 13px;
+
+	&__title { font-weight: 700; color: #0f172a; }
+	&__list { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+	&__status { margin-left: auto; font-weight: 600; color: var(--ekmusta-accent); }
+}
+
+.ekmusta-break {
+	margin: 0;
+	padding: 3px 10px;
+	border-radius: 999px;
+	background: #fff;
+	border: 1px solid #e2e8f0;
+	color: #334155;
+	font-weight: 600;
+	transition: background .15s, color .15s, border-color .15s;
+
+	&.is-active {
+		background: var(--ekmusta-accent);
+		border-color: var(--ekmusta-accent);
+		color: var(--ekmusta-accent-ink);
+	}
+}
+
+// Out of stock: one calm line instead of a full set of dead controls.
+.ekmusta-matrix-wrapper.is-out-of-stock {
+	.ekmusta-matrix-row { opacity: .6; }
+	.ekmusta-qty-stepper, .ekmusta-col-total, .ekmusta-matrix-actions { visibility: hidden; }
+	.ekmusta-matrix-footer { background: #f8fafc; }
+	.ekmusta-moq-text strong {
+		display: inline-flex;
+		padding: 3px 10px;
+		border-radius: 999px;
+		background: #fee2e2;
+		color: #b91c1c;
+		font-size: 12px;
+	}
+}
+
+// Shoppers in the catalogue list: retail price and a quiet invitation.
+.ekmusta-matrix-wrapper.is-locked:has(.ekmusta-guest-row) {
+	padding: 0;
+	border: 0;
+	background: none;
+	box-shadow: none;
+}
+
+.ekmusta-guest-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 10px 18px;
+
+	&__price { color: #0f172a; font-size: 1.05rem; font-weight: 700; }
+
+	&__cta {
+		display: inline-flex;
+		align-items: center;
+		gap: 6px;
+		padding: 8px 14px;
+		border-radius: 999px;
+		background: color-mix(in srgb, var(--ekmusta-accent) 9%, #fff);
+		color: var(--ekmusta-accent) !important;
+		font-size: 13px;
+		font-weight: 650;
+		text-decoration: none !important;
+		transition: background .15s;
+
+		svg { width: 15px; height: 15px; }
+		&:hover { background: color-mix(in srgb, var(--ekmusta-accent) 16%, #fff); }
+	}
+}
+
+// Catalogue: list / grid switch
+.ekmusta-view-toggle {
+	display: inline-flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 4px;
+	margin: 0 0 16px auto;
+	padding: 4px;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	background: #f1f5f9;
+	float: none;
+
+	button {
+		display: inline-flex;
+		align-items: center;
+		gap: 6px;
+		padding: 6px 13px;
+		border: 0;
+		border-radius: 8px;
+		background: transparent;
+		color: #64748b;
+		font: inherit;
+		font-size: 13px;
+		font-weight: 650;
+		cursor: pointer;
+		transition: background .15s, color .15s, box-shadow .15s;
+
+		svg { width: 15px; height: 15px; fill: currentColor; }
+		&:hover { color: #0f172a; }
+
+		&[aria-pressed="true"] {
+			background: #ffffff;
+			color: var(--ekmusta-accent, #2457e6);
+			box-shadow: 0 1px 3px rgba(15, 23, 42, .08);
+		}
+	}
+}
+.ekmusta-view-toggle + .ekmusta-catalog-list {
+	clear: both;
+}
+
+.ekmusta-catalog-list.is-grid {
+	display: grid !important;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 20px;
+
+	> li { margin: 0 !important; min-width: 0; }
+
+	.ekmusta-catalog-row {
+		display: grid !important;
+		grid-template-columns: minmax(0, 1fr);
+		grid-template-rows: auto 1fr;
+		align-items: start;
+		height: 100%;
+		gap: 16px;
+		padding: 20px !important;
+		border: 1px solid #e2e8f0 !important;
+		border-radius: 18px;
+		background: #fff;
+		transition: box-shadow .2s, border-color .2s, transform .2s;
+
+		&:hover { border-color: #93c5fd !important; box-shadow: 0 16px 34px -18px rgba(36, 87, 230, .22); }
+
+		> .wp-block-group:first-child { flex-basis: auto !important; width: 100%; padding-bottom: 14px; border-bottom: 1px solid #f1f5f9; }
+		.wp-block-post-featured-image, .wp-block-post-featured-image img { width: 84px !important; height: 84px !important; }
+		.ekmusta-matrix-wrapper { width: 100%; min-width: 0; align-self: end; }
+		.ekmusta-guest-row { justify-content: space-between; }
+	}
+}
+
+@media (max-width: 820px) {
+	.ekmusta-catalog-list.is-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+// Small screens: stack catalogue rows and the catalogue bar.
+@media (max-width: 781px) {
+	.ekmusta-catalog-row {
+		display: grid !important;
+		grid-template-columns: minmax(0, 1fr);
+		gap: 14px;
+
+		> .wp-block-group:first-child { flex-basis: auto !important; width: 100%; }
+		.ekmusta-matrix-wrapper { width: 100%; }
+	}
+
+	.ekmusta-sticky-order-bar {
+		> .wp-block-group { flex-wrap: wrap !important; width: 100%; }
+		.wp-block-search { flex: 1 1 auto; min-width: 0; }
+		.wp-block-search__inside-wrapper { width: 100% !important; }
+	}
+
+	.ekmusta-guest-row { justify-content: space-between; }
+}
+
+// ---------------------------------------------------------------------------
+// Compact rows: one line per option wherever there is room.
+// ---------------------------------------------------------------------------
+.ekmusta-matrix-wrapper {
+	// Price, list price and saving sit on one line.
+	.ekmusta-cell-price {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 2px 8px;
+	}
+	.ekmusta-price-meta { display: inline-flex; align-items: baseline; gap: 6px; }
+
+	.ekmusta-matrix-row:not(.ekmusta-matrix-row--head) { padding-top: 10px; padding-bottom: 10px; }
+
+	// Medium width (catalogue rows, wide sidebars): one line per option, line total moves to the footer subtotal.
+	@container (min-width: 420px) and (max-width: 700px) {
+		.ekmusta-matrix-row--head { display: none; }
+		.ekmusta-matrix-row {
+			grid-template-columns: minmax(0, 1fr) auto auto;
+			grid-template-areas: "item price qty";
+			gap: 4px 14px;
+			padding: 10px 16px;
+		}
+		.ekmusta-cell-item { grid-area: item; min-width: 0; }
+		.ekmusta-cell-price { grid-area: price; flex-direction: column; align-items: flex-end; gap: 0; text-align: right; }
+		.ekmusta-price-was { display: none; }
+		.ekmusta-col-qty { grid-area: qty; }
+		.ekmusta-col-total { display: none; }
+		.ekmusta-variant-label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+		.ekmusta-matrix-footer { flex-wrap: nowrap; align-items: center; }
+		.ekmusta-matrix-actions { width: auto; flex: 0 0 auto; }
+	}
+}
+
+// Volume strip inside a catalogue row: a flat band across the top of the order grid.
+.ekmusta-catalog-row .ekmusta-breaks {
+	margin: 0 !important;
+	border-radius: 0 !important;
+	border-width: 0 0 1px !important;
+	padding: 10px 16px;
+	gap: 6px 10px;
+
+	.ekmusta-break { border-radius: 4px; padding: 2px 8px; }
+	&__status { flex-basis: 100%; margin-left: 0; text-align: left; }
+}
+
+// ---------------------------------------------------------------------------
+// Grid view: browse first. Big image, key facts, sizes open on demand.
+// ---------------------------------------------------------------------------
+.ekmusta-catalog-list.is-grid .ekmusta-catalog-row {
+	> .wp-block-group:first-child {
+		flex-direction: column !important;
+		align-items: stretch !important;
+		gap: 12px !important;
+	}
+	.wp-block-post-featured-image,
+	.wp-block-post-featured-image img {
+		width: 100% !important;
+		height: 190px !important;
+	}
+	.wp-block-post-featured-image img { object-fit: cover !important; object-position: center; background: #f8fafc; }
+
+	// Keep the facts that decide a purchase: minimum and stock. The SKU is in the product page.
+	.wp-block-group .wp-block-group p:first-child { display: none !important; }
+
+	.ekmusta-matrix-row--head,
+	.ekmusta-sku,
+	.ekmusta-col-total,
+	.ekmusta-price-was,
+	.ekmusta-breaks__list .ekmusta-break:not(:first-child) { display: none !important; }
+
+	.ekmusta-breaks { padding: 8px 14px !important; }
+	.ekmusta-breaks__status:empty { display: none; }
+
+	.ekmusta-matrix-row {
+		grid-template-columns: minmax(0, 1fr) auto auto !important;
+		grid-template-areas: "item price qty" !important;
+		gap: 4px 12px !important;
+		padding: 9px 14px !important;
+	}
+	.ekmusta-cell-item { grid-area: item; min-width: 0; }
+	.ekmusta-cell-price { grid-area: price; flex-direction: column; align-items: flex-end; gap: 0; }
+	.ekmusta-col-qty { grid-area: qty; }
+	.ekmusta-matrix-footer { padding: 12px 14px !important; }
+	.ekmusta-moq-text { font-size: 12.5px; }
+}
+
+// Products with several options: rows open when the buyer asks for them.
+.ekmusta-sizes-toggle { display: none; }
+.ekmusta-catalog-list.is-grid {
+	.ekmusta-matrix-wrapper.has-options .ekmusta-sizes-toggle {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		width: 100%;
+		padding: 11px 14px;
+		border: 0;
+		border-bottom: 1px solid var(--ekmusta-line);
+		background: transparent;
+		color: var(--ekmusta-ink);
+		font: inherit;
+		font-size: 14px;
+		font-weight: 650;
+		cursor: pointer;
+
+		&::after { content: "▾"; color: var(--ekmusta-accent); transition: transform .2s; }
+		&:hover { color: var(--ekmusta-accent); }
+	}
+	.ekmusta-matrix-wrapper.has-options:not(.is-open) .ekmusta-matrix-rows { display: none; }
+	.ekmusta-matrix-wrapper.has-options.is-open .ekmusta-sizes-toggle::after { transform: rotate(180deg); }
+}
+
+// ---------------------------------------------------------------------------
+// Wide order grid (product pages): one line per option, flat volume band.
+// ---------------------------------------------------------------------------
+.ekmusta-matrix-wrapper {
+	// Volume band: flat strip under the header, steps and hint on one line when they fit.
+	.ekmusta-breaks {
+		margin: 0;
+		border-radius: 0;
+		border-width: 0 0 1px;
+		padding: 10px 18px;
+		gap: 6px 10px;
+
+		.ekmusta-break { border-radius: 6px; padding: 3px 9px; }
+		&__status { margin-left: auto; }
+	}
+
+	@container (min-width: 701px) {
+		.ekmusta-matrix-row {
+			grid-template-columns: minmax(0, 1.2fr) minmax(170px, 1.3fr) auto minmax(80px, auto);
+			padding-top: 10px;
+			padding-bottom: 10px;
+		}
+		.ekmusta-matrix-row--head { padding-top: 9px; padding-bottom: 9px; }
+		// Price, list price and saving on a single line.
+		.ekmusta-cell-price { flex-direction: row; flex-wrap: nowrap; align-items: baseline; gap: 8px; white-space: nowrap; }
+		.ekmusta-price-meta { display: inline-flex; align-items: baseline; gap: 6px; }
+		.ekmusta-col-total { text-align: right; font-variant-numeric: tabular-nums; }
+		// Footer: progress on the left, subtotal and button on the right, one row.
+		.ekmusta-matrix-footer { flex-wrap: nowrap; align-items: center; gap: 18px; }
+		.ekmusta-moq-status { flex: 1 1 auto; min-width: 0; }
+		.ekmusta-moq-text { flex-wrap: wrap; }
+	}
+}
+
+// Medium widths: saving sits right after the price, list price hidden (it is in the Save badge).
+@container (min-width: 420px) and (max-width: 700px) {
+	.ekmusta-matrix-wrapper .ekmusta-cell-price { flex-direction: row !important; align-items: baseline !important; gap: 8px !important; white-space: nowrap; }
+	.ekmusta-matrix-wrapper .ekmusta-matrix-subtotal { display: flex; flex-direction: column; align-items: flex-end; }
+}

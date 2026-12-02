@@ -1,0 +1,485 @@
+@use "@wordpress/dataviews/build-style/style.css";
+
+.ekmusta-admin-shell {
+	margin: 20px 24px 40px 4px;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, sans-serif;
+	max-width: 1400px;
+
+	.ekmusta-admin-hero {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 20px;
+		padding: 24px 32px;
+		background: linear-gradient(135deg, #09090b 0%, #1e293b 100%);
+		color: #ffffff;
+		border-radius: 12px;
+		margin-bottom: 24px;
+		box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.12);
+
+		&__left {
+			display: flex;
+			align-items: center;
+			gap: 20px;
+		}
+
+		.ekmusta-admin-logo {
+			width: 52px;
+			height: 52px;
+			flex: 0 0 52px;
+			border-radius: 12px;
+			box-shadow: 0 4px 12px rgba(43, 47, 207, 0.35);
+
+			svg {
+				display: block;
+				width: 100%;
+				height: 100%;
+			}
+		}
+
+		.ekmusta-admin-title-row {
+			display: flex;
+			align-items: center;
+			gap: 12px;
+			margin-bottom: 4px;
+
+			h1 {
+				color: #ffffff;
+				font-size: 22px;
+				font-weight: 700;
+				margin: 0;
+				padding: 0;
+			}
+
+			.ekmusta-version-pill {
+				background: rgba(37, 99, 235, 0.35);
+				border: 1px solid rgba(96, 165, 250, 0.5);
+				color: #93c5fd;
+				font-size: 11px;
+				font-weight: 700;
+				padding: 2px 10px;
+				border-radius: 999px;
+			}
+		}
+
+		p {
+			margin: 0;
+			color: #94a3b8;
+			font-size: 13.5px;
+		}
+
+		&__actions {
+			display: flex;
+			gap: 12px;
+			align-items: center;
+			flex-wrap: wrap;
+
+			.components-button.is-secondary {
+				background: rgba(255, 255, 255, 0.1);
+				color: #ffffff;
+				border: 1px solid rgba(255, 255, 255, 0.25);
+				font-weight: 500;
+				transition: all 0.15s ease;
+
+				&:hover {
+					background: rgba(255, 255, 255, 0.2);
+					border-color: rgba(255, 255, 255, 0.4);
+				}
+			}
+		}
+	}
+
+	.ekmusta-kpi-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+		gap: 18px;
+		margin-bottom: 24px;
+	}
+
+	.ekmusta-kpi-card {
+		background: #ffffff;
+		border: 1px solid #e2e8f0;
+		border-radius: 12px;
+		padding: 20px 22px;
+		display: flex;
+		flex-direction: column;
+		gap: 4px;
+		box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+		transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+		&:hover {
+			transform: translateY(-1px);
+			box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+		}
+
+		&--amber { border-left: 4px solid #f59e0b; }
+		&--emerald { border-left: 4px solid #10b981; }
+		&--brand { border-left: 4px solid #2563eb; }
+		&--purple { border-left: 4px solid #8b5cf6; }
+
+		.ekmusta-kpi-label {
+			font-size: 11.5px;
+			font-weight: 700;
+			text-transform: uppercase;
+			letter-spacing: 0.05em;
+			color: #64748b;
+		}
+
+		.ekmusta-kpi-value {
+			font-size: 26px;
+			font-weight: 800;
+			color: #0f172a;
+			line-height: 1.2;
+		}
+
+		.ekmusta-kpi-sub {
+			font-size: 12px;
+			color: #64748b;
+		}
+	}
+
+	.ekmusta-admin-tabs {
+		display: flex;
+		gap: 8px;
+		margin-bottom: 20px;
+		border-bottom: 1px solid #e2e8f0;
+		padding-bottom: 12px;
+
+		.ekmusta-tab-btn {
+			padding: 9px 18px;
+			border-radius: 8px;
+			border: 1px solid transparent;
+			background: transparent;
+			color: #475569;
+			font-size: 14px;
+			font-weight: 600;
+			cursor: pointer;
+			transition: all 0.15s ease;
+
+			&:hover {
+				background: #f1f5f9;
+				color: #0f172a;
+			}
+
+			&.is-active {
+				background: #2563eb;
+				color: #ffffff;
+				box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+			}
+		}
+	}
+}
+
+.ekmusta-dataviews-container {
+	background: #fff;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	padding: 28px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+
+	.ekmusta-dataviews-header {
+		margin-bottom: 18px;
+		h2 {
+			font-size: 19px;
+			font-weight: 700;
+			margin: 0;
+			color: #0f172a;
+		}
+	}
+
+	.ekmusta-company-cell {
+		display: flex;
+		flex-direction: column;
+		gap: 2px;
+
+		.ekmusta-username-sub {
+			font-size: 11.5px;
+			color: #64748b;
+		}
+	}
+
+	.ekmusta-tax-code {
+		background: #f1f5f9;
+		padding: 3px 7px;
+		border-radius: 4px;
+		font-size: 12px;
+		color: #334155;
+	}
+
+	.ekmusta-badge {
+		display: inline-block;
+		padding: 3px 10px;
+		border-radius: 999px;
+		font-size: 11px;
+		font-weight: 700;
+		letter-spacing: 0.03em;
+
+		&--approved {
+			background: #dcfce7;
+			color: #166534;
+		}
+		&--pending {
+			background: #fef9c3;
+			color: #854d0e;
+		}
+		&--rejected {
+			background: #fee2e2;
+			color: #991b1b;
+		}
+	}
+
+	.ekmusta-tier-pill {
+		display: inline-flex;
+		align-items: center;
+		padding: 3px 10px;
+		border-radius: 6px;
+		font-size: 12px;
+		font-weight: 700;
+		&--platinum, &--purple { background: #f3e8ff; color: #6d28d9; }
+		&--gold, &--amber { background: #fef3c7; color: #b45309; }
+		&--silver, &--slate { background: #f1f5f9; color: #334155; }
+		&--blue { background: #eff6ff; color: #1d4ed8; }
+		&--emerald { background: #ecfdf5; color: #047857; }
+		&--rose { background: #fff1f2; color: #be123c; }
+	}
+
+	.ekmusta-discount-pill {
+		color: #15803d;
+		font-weight: 700;
+	}
+}
+
+.ekmusta-settings-panel {
+	.ekmusta-settings-section {
+		padding: 24px;
+		background: #ffffff;
+		border: 1px solid #e2e8f0;
+		border-radius: 10px;
+		margin-bottom: 24px;
+
+		.ekmusta-section-header {
+			margin-bottom: 20px;
+			padding-bottom: 12px;
+			border-bottom: 1px solid #f1f5f9;
+
+			h2 {
+				margin: 0 0 6px 0;
+				font-size: 17px;
+				font-weight: 700;
+				color: #0f172a;
+			}
+
+			.ekmusta-panel-desc {
+				margin: 0;
+				color: #64748b;
+				font-size: 13.5px;
+				line-height: 1.5;
+			}
+		}
+	}
+
+	.ekmusta-tiers-list {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+		margin-bottom: 14px;
+	}
+
+	.ekmusta-tier-pill-row-card {
+		background: #f8fafc;
+		border: 1px solid #e2e8f0;
+		border-radius: 8px;
+		padding: 14px 18px;
+		transition: border-color 0.15s ease;
+
+		&:hover {
+			border-color: #cbd5e1;
+		}
+
+		.components-base-control {
+			margin-bottom: 0;
+		}
+	}
+
+	.ekmusta-settings-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		gap: 20px;
+	}
+
+	.ekmusta-toggles-list {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+		background: #f8fafc;
+		padding: 16px 20px;
+		border-radius: 8px;
+		border: 1px solid #e2e8f0;
+
+		.components-base-control {
+			margin-bottom: 0;
+		}
+	}
+
+	.ekmusta-toggle-wrap {
+		background: #f8fafc;
+		padding: 14px 18px;
+		border-radius: 8px;
+		border: 1px solid #e2e8f0;
+		display: flex;
+		align-items: center;
+
+		.components-base-control {
+			margin-bottom: 0;
+			width: 100%;
+		}
+	}
+
+	.ekmusta-settings-footer {
+		display: flex;
+		justify-content: flex-start;
+		padding-top: 12px;
+	}
+}
+
+.ekmusta-guide-panel {
+	h2 {
+		margin-top: 0;
+		margin-bottom: 20px;
+		font-size: 18px;
+	}
+	.ekmusta-guide-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		gap: 18px;
+	}
+	.ekmusta-guide-card {
+		border: 1px solid #e2e8f0;
+		border-radius: 10px;
+		padding: 22px;
+		background: #f8fafc;
+		display: flex;
+		flex-direction: column;
+		gap: 10px;
+		transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+		&:hover {
+			transform: translateY(-2px);
+			box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+			background: #ffffff;
+		}
+
+		.ekmusta-guide-tag {
+			align-self: flex-start;
+			background: #dbeafe;
+			color: #1d4ed8;
+			font-size: 11px;
+			font-weight: 700;
+			padding: 3px 8px;
+			border-radius: 4px;
+			text-transform: uppercase;
+			letter-spacing: 0.04em;
+		}
+
+		h3 {
+			margin: 2px 0 0;
+			font-size: 16px;
+			color: #0f172a;
+			font-weight: 700;
+		}
+
+		code {
+			display: block;
+			padding: 8px 10px;
+			background: #0f172a;
+			color: #38bdf8;
+			border-radius: 6px;
+			font-size: 12px;
+		}
+
+		p {
+			margin: 2px 0;
+			color: #475569;
+			font-size: 13.5px;
+			line-height: 1.5;
+			flex: 1;
+		}
+
+		a {
+			font-weight: 600;
+			color: #2563eb;
+			text-decoration: none;
+			font-size: 13px;
+
+			&:hover {
+				text-decoration: underline;
+			}
+		}
+	}
+}
+
+
+.ekmusta-field-label {
+	margin: 0 0 8px;
+	font-size: 11px;
+	font-weight: 500;
+	text-transform: uppercase;
+}
+
+.ekmusta-field-help {
+	margin: 8px 0 0;
+	color: #64748b;
+	font-size: 12px;
+}
+
+.ekmusta-appearance-preview {
+	display: grid;
+	gap: 10px;
+	justify-items: start;
+	margin-top: 12px;
+}
+
+.ekmusta-appearance-bar {
+	display: flex;
+	gap: 12px;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	max-width: 360px;
+	box-sizing: border-box;
+	padding: 10px 14px;
+	border-radius: 10px;
+	font-size: 13px;
+
+	span {
+		padding: 6px 12px;
+		border-radius: 6px;
+		font-weight: 600;
+	}
+}
+
+.ekmusta-appearance-button {
+	padding: 8px 16px;
+	border-radius: 8px;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+// KPI cards: insights
+.ekmusta-admin-shell .ekmusta-kpi-card {
+	text-align: left;
+	font: inherit;
+
+	em { font-style: normal; font-weight: 700; }
+	em.is-up { color: #059669; }
+	em.is-down { color: #dc2626; }
+}
+.ekmusta-admin-shell button.ekmusta-kpi-card { cursor: default; }
+.ekmusta-admin-shell button.ekmusta-kpi-card.has-action { cursor: pointer; transition: transform .15s, box-shadow .15s; }
+.ekmusta-admin-shell button.ekmusta-kpi-card.has-action:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -14px rgba(15, 23, 42, .35); }
+.ekmusta-admin-shell button.ekmusta-kpi-card.has-action .ekmusta-kpi-sub { color: #b45309; font-weight: 600; }
+
+.ekmusta-admin-shell .ekmusta-kpi-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1100px) { .ekmusta-admin-shell .ekmusta-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .ekmusta-admin-shell .ekmusta-kpi-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,1927 @@
+# Copyright (C) 2026 Rayaxis Technologies
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ekmusta – Wholesale & B2B for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ekmusta\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-28T12:01:32+05:45\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: ekmusta\n"
+
+#. Plugin Name of the plugin
+#: ekmusta.php
+msgid "Ekmusta – Wholesale & B2B for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: ekmusta.php
+msgid "https://ekmusta.com/"
+msgstr ""
+
+#. Description of the plugin
+#: ekmusta.php
+msgid "Wholesale accounts, tier pricing, minimum order quantities and fast bulk ordering for WooCommerce, built on blocks."
+msgstr ""
+
+#. Author of the plugin
+#: ekmusta.php
+msgid "Rayaxis Technologies"
+msgstr ""
+
+#. Author URI of the plugin
+#: ekmusta.php
+msgid "https://www.rayaxis.com/"
+msgstr ""
+
+#: build/blocks/sku-importer/render.php:23
+msgid "The SKUs could not be imported."
+msgstr ""
+
+#: build/blocks/sku-importer/render.php:24
+#: build/blocks/wholesale-matrix/render.php:120
+#: build/blocks/wholesale-registration/render.php:36
+#: templates/myaccount-wholesale.php:37
+msgid "Connection problem. Please try again."
+msgstr ""
+
+#: build/blocks/sku-importer/render.php:25
+msgid "1 line added to your cart."
+msgstr ""
+
+#. translators: %d: number of lines added (2 or more)
+#: build/blocks/sku-importer/render.php:27
+#, php-format
+msgid "%d lines added to your cart."
+msgstr ""
+
+#. translators: %d: units available
+#: build/blocks/sku-importer/render.php:29
+#: includes/Pro/SkuImporter.php:196
+#, php-format
+msgid "Only %d available"
+msgstr ""
+
+#. translators: %d: minimum order quantity
+#: build/blocks/sku-importer/render.php:31
+#: includes/Pro/SkuImporter.php:215
+#, php-format
+msgid "Minimum order is %d units"
+msgstr ""
+
+#. translators: 1: lines done, 2: total lines
+#: build/blocks/sku-importer/render.php:33
+#, php-format
+msgid "Checking %1$d of %2$d lines…"
+msgstr ""
+
+#. translators: 1: lines done, 2: total lines
+#: build/blocks/sku-importer/render.php:35
+#, php-format
+msgid "Adding %1$d of %2$d lines…"
+msgstr ""
+
+#. translators: %d: suggested quantity
+#: build/blocks/sku-importer/render.php:37
+#, php-format
+msgid "Use %d"
+msgstr ""
+
+#: build/blocks/sku-importer/render.php:38
+msgid "Add 1 line to cart"
+msgstr ""
+
+#. translators: %d: number of lines (2 or more)
+#: build/blocks/sku-importer/render.php:40
+#, php-format
+msgid "Add %d lines to cart"
+msgstr ""
+
+#: build/blocks/sku-importer/render.php:41
+msgid "Save the spreadsheet as CSV first (File → Save as → CSV), then choose that file."
+msgstr ""
+
+#: build/blocks/wholesale-matrix/render.php:80
+msgid "Per unit"
+msgstr ""
+
+#. translators: 1: minimum quantity, 2: quantity selected
+#: build/blocks/wholesale-matrix/render.php:103
+#, php-format
+msgid "Minimum order is %1$d units (selected: %2$d)."
+msgstr ""
+
+#. translators: %d: number of units
+#: build/blocks/wholesale-matrix/render.php:105
+#, php-format
+msgid "Added %d units to your cart."
+msgstr ""
+
+#. translators: 1: units selected, 2: minimum order quantity
+#: build/blocks/wholesale-matrix/render.php:107
+#, php-format
+msgid "%1$d of %2$d units"
+msgstr ""
+
+#. translators: %d: units still needed
+#: build/blocks/wholesale-matrix/render.php:109
+#, php-format
+msgid "%d more to reach the minimum"
+msgstr ""
+
+#: build/blocks/wholesale-matrix/render.php:110
+msgid "Minimum reached"
+msgstr ""
+
+#. translators: %d: discount percentage
+#: build/blocks/wholesale-matrix/render.php:112
+#, php-format
+msgid "Save %d%%"
+msgstr ""
+
+#. translators: 1: quantity, 2: extra discount percentage
+#: build/blocks/wholesale-matrix/render.php:114
+#, php-format
+msgid "%1$d+ units: extra %2$s%% off"
+msgstr ""
+
+#. translators: %s: extra discount percentage
+#: build/blocks/wholesale-matrix/render.php:116
+#, php-format
+msgid "Volume discount: extra %s%% off"
+msgstr ""
+
+#. translators: 1: units still needed, 2: next discount percentage
+#: build/blocks/wholesale-matrix/render.php:118
+#, php-format
+msgid "Add %1$d more for an extra %2$s%% off"
+msgstr ""
+
+#: build/blocks/wholesale-matrix/render.php:119
+msgid "These items could not be added to your cart."
+msgstr ""
+
+#: build/blocks/wholesale-registration/render.php:25
+#: includes/Pro/WholesaleDashboard.php:260
+#: build/admin/index.js:60
+msgid "Pending review"
+msgstr ""
+
+#: build/blocks/wholesale-registration/render.php:26
+#: includes/Pro/WholesaleDashboard.php:261
+#: build/admin/index.js:60
+msgid "Approved"
+msgstr ""
+
+#: build/blocks/wholesale-registration/render.php:27
+#: includes/Pro/WholesaleDashboard.php:262
+msgid "Not approved"
+msgstr ""
+
+#: build/blocks/wholesale-registration/render.php:35
+msgid "We could not process your application. Please try again."
+msgstr ""
+
+#: includes/Admin/DataViews.php:33
+#: build/admin/index.js:65
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/DataViews.php:41
+#: includes/Admin/DataViews.php:42
+#: build/admin/index.js:62
+msgid "Ekmusta"
+msgstr ""
+
+#: includes/Admin/DataViews.php:230
+msgid "Choose a status or a tier to apply."
+msgstr ""
+
+#: includes/Admin/DataViews.php:234
+msgid "That pricing tier does not exist."
+msgstr ""
+
+#: includes/Admin/ProductMeta.php:33
+msgid "Minimum order quantity for wholesale buyers."
+msgstr ""
+
+#: includes/Admin/ProductMeta.php:68
+msgid "Wholesale minimum (units)"
+msgstr ""
+
+#: includes/Admin/ProductMeta.php:70
+msgid "Wholesale buyers must order at least this many units of the product, across all its variations. Leave at 1 to use the store-wide minimum."
+msgstr ""
+
+#. translators: 1: tier name, 2: currency symbol
+#: includes/Admin/ProductMeta.php:88
+#: includes/Admin/ProductMeta.php:138
+#, php-format
+msgid "%1$s wholesale price (%2$s)"
+msgstr ""
+
+#. translators: %d: discount percentage
+#: includes/Admin/ProductMeta.php:93
+#, php-format
+msgid "Optional fixed price for this tier. Leave empty to use the tier discount (%d%%)."
+msgstr ""
+
+#: includes/Admin/ProductMeta.php:142
+#: includes/Notifications/EmailHandler.php:116
+msgid "Tier discount"
+msgstr ""
+
+#: includes/Api/Cart.php:65
+msgid "Enter a quantity for at least one item."
+msgstr ""
+
+#. translators: 1: minimum quantity, 2: quantity requested
+#: includes/Api/Cart.php:87
+#, php-format
+msgid "Minimum order is %1$d units (you selected %2$d)."
+msgstr ""
+
+#: includes/Api/Cart.php:104
+msgid "Out of stock or unavailable."
+msgstr ""
+
+#: includes/Api/Cart.php:110
+msgid "Invalid product option."
+msgstr ""
+
+#: includes/Api/Cart.php:128
+msgid "Could not add this quantity."
+msgstr ""
+
+#: includes/Api/CartSession.php:44
+msgid "Please log in to place wholesale orders."
+msgstr ""
+
+#: includes/Api/CartSession.php:52
+msgid "Your account is not approved for wholesale ordering yet."
+msgstr ""
+
+#: includes/Api/CartSession.php:63
+msgid "The cart is not available. Please reload the page and try again."
+msgstr ""
+
+#: includes/Api/Registration.php:71
+msgid "Please enter your company name."
+msgstr ""
+
+#: includes/Api/Registration.php:75
+msgid "Please enter a valid tax ID (letters and numbers only)."
+msgstr ""
+
+#: includes/Api/Registration.php:130
+msgid "This account already has a wholesale application."
+msgstr ""
+
+#: includes/Api/Registration.php:146
+msgid "Please enter a valid business email address."
+msgstr ""
+
+#: includes/Api/Registration.php:150
+msgid "Password must be at least 8 characters long."
+msgstr ""
+
+#: includes/Api/Registration.php:170
+msgid "We could not create your account. Please check your details and try again."
+msgstr ""
+
+#: includes/Api/Registration.php:196
+msgid "Too many applications from this connection. Please try again in an hour."
+msgstr ""
+
+#: includes/Api/Registration.php:216
+msgid "Thank you. Your wholesale application has been received. We will email you about the next steps. If you already have an account, please log in instead."
+msgstr ""
+
+#: includes/Bootstrap.php:60
+msgid "Ekmusta needs WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/CatalogView.php:103
+msgid "Search by name or SKU"
+msgstr ""
+
+#. translators: %s: search term
+#: includes/CatalogView.php:185
+#, php-format
+msgid "No products match “%s”"
+msgstr ""
+
+#. translators: %s: search term
+#: includes/CatalogView.php:186
+msgid "Check the spelling, try part of a SKU, or browse all products."
+msgstr ""
+
+#: includes/CatalogView.php:188
+msgid "Show all products"
+msgstr ""
+
+#: includes/CatalogView.php:197
+msgid "Catalogue layout"
+msgstr ""
+
+#: includes/CatalogView.php:198
+msgid "List"
+msgstr ""
+
+#: includes/CatalogView.php:199
+msgid "Grid"
+msgstr ""
+
+#. translators: %s: search term
+#: includes/CatalogView.php:211
+#, php-format
+msgid "Showing results for “%s”"
+msgstr ""
+
+#: includes/CatalogView.php:213
+msgid "Clear search"
+msgstr ""
+
+#: includes/CatalogView.php:253
+#: templates/blocks/sku-importer.php:28
+msgid "Quick order"
+msgstr ""
+
+#: includes/CatalogView.php:254
+msgid "Close"
+msgstr ""
+
+#. translators: %d: number of options, such as sizes, for a product.
+#: includes/CatalogView.php:256
+#, php-format
+msgid "Choose options (%d)"
+msgstr ""
+
+#: includes/CatalogView.php:257
+msgid "Searching products…"
+msgstr ""
+
+#: includes/CatalogView.php:258
+msgid "Showing matches on this page. Searching all products…"
+msgstr ""
+
+#: includes/CatalogView.php:259
+msgid "No matches on this page. Searching all products…"
+msgstr ""
+
+#. translators: 1: product name, 2: minimum quantity, 3: quantity in cart
+#: includes/MinimumOrder.php:121
+#, php-format
+msgid "The wholesale minimum for \"%1$s\" is %2$d units. Your cart has %3$d."
+msgstr ""
+
+#. translators: 1: site name, 2: company name
+#: includes/Notifications/EmailHandler.php:31
+#, php-format
+msgid "[%1$s] New wholesale application: %2$s"
+msgstr ""
+
+#: includes/Notifications/EmailHandler.php:36
+msgid "New wholesale application"
+msgstr ""
+
+#: includes/Notifications/EmailHandler.php:59
+msgid "A new business has applied for a wholesale buyer account and is awaiting review:"
+msgstr ""
+
+#: includes/Notifications/EmailHandler.php:60
+msgid "Company Name"
+msgstr ""
+
+#: includes/Notifications/EmailHandler.php:64
+msgid "Contact Email"
+msgstr ""
+
+#: includes/Notifications/EmailHandler.php:68
+msgid "Review application"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/Notifications/EmailHandler.php:92
+#, php-format
+msgid "Your wholesale account at %s is approved"
+msgstr ""
+
+#: includes/Notifications/EmailHandler.php:96
+msgid "Your wholesale account is approved"
+msgstr ""
+
+#. translators: %s: company name
+#: includes/Notifications/EmailHandler.php:112
+#, php-format
+msgid "Hello %s,"
+msgstr ""
+
+#: includes/Notifications/EmailHandler.php:113
+msgid "Your wholesale application has been approved. Log in to see your wholesale prices and place bulk orders."
+msgstr ""
+
+#: includes/Notifications/EmailHandler.php:114
+#: templates/myaccount-wholesale.php:58
+#: build/admin/index.js:62
+#: build/admin/index.js:67
+msgid "Pricing tier"
+msgstr ""
+
+#: includes/Notifications/EmailHandler.php:118
+msgid "Your wholesale prices are shown across the store while you are logged in."
+msgstr ""
+
+#: includes/Notifications/EmailHandler.php:120
+msgid "Start ordering"
+msgstr ""
+
+#: includes/Pricing.php:161
+msgid "Log in to see prices"
+msgstr ""
+
+#: includes/Pricing.php:169
+msgid "Wholesale price"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:69
+#: build/catalog/index.js:10
+msgid "SKU"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:70
+#: templates/blocks/sku-importer.php:103
+msgid "Product"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:71
+msgid "Type"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:72
+msgid "Parent SKU"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:73
+msgid "Regular price"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:74
+msgid "Sale price"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:75
+msgid "Stock"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:76
+msgid "Minimum order"
+msgstr ""
+
+#. translators: %s: pricing tier name, e.g. Gold
+#: includes/Pro/CatalogTransfer.php:82
+#, php-format
+msgid "%s price"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:223
+msgid "No SKU"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:228
+#: includes/Pro/SkuImporter.php:166
+#: includes/Pro/SkuImporter.php:242
+msgid "SKU not found"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:252
+msgid "Prices and stock go on each option (variation), not the main product"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:256
+msgid "Minimums are set on the main product, not on an option"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:262
+msgid "The regular price cannot be cleared"
+msgstr ""
+
+#. translators: %s: the value that is not a valid price
+#: includes/Pro/CatalogTransfer.php:270
+#, php-format
+msgid "\"%s\" is not a valid price"
+msgstr ""
+
+#. translators: %s: the value that is not a whole number
+#: includes/Pro/CatalogTransfer.php:277
+#, php-format
+msgid "\"%s\" is not a whole number"
+msgstr ""
+
+#: includes/Pro/CatalogTransfer.php:302
+msgid "The sale price must be lower than the regular price"
+msgstr ""
+
+#. translators: %s: extra discount percentage
+#: includes/Pro/Rules.php:187
+#, php-format
+msgid "extra %s%% off applied"
+msgstr ""
+
+#. translators: 1: units still needed, 2: next discount percentage
+#: includes/Pro/Rules.php:191
+#, php-format
+msgid "add %1$d more for %2$s%% off"
+msgstr ""
+
+#: includes/Pro/Rules.php:194
+#: templates/blocks/order-grid.php:59
+#: templates/blocks/order-grid.php:60
+#: build/settings-pro/index.js:1
+#: build/settings-pro/index.js:2
+msgid "Volume pricing"
+msgstr ""
+
+#: includes/Pro/SkuImporter.php:172
+msgid "No options of this product are available"
+msgstr ""
+
+#: includes/Pro/SkuImporter.php:173
+#: templates/blocks/sku-importer.php:119
+msgid "Choose an option"
+msgstr ""
+
+#: includes/Pro/SkuImporter.php:177
+#: includes/Pro/SkuImporter.php:252
+msgid "Out of stock or unavailable"
+msgstr ""
+
+#: includes/Pro/SkuImporter.php:194
+msgid "Everything in stock is already in your cart"
+msgstr ""
+
+#: includes/Pro/SkuImporter.php:247
+msgid "This SKU has options. Use the SKU of a specific option."
+msgstr ""
+
+#: includes/Pro/SkuImporter.php:273
+msgid "Could not add this quantity"
+msgstr ""
+
+#. translators: 1: product name, 2: minimum quantity, 3: quantity in cart
+#: includes/Pro/SkuImporter.php:285
+#, php-format
+msgid "\"%1$s\" needs at least %2$d units to check out (cart has %3$d)."
+msgstr ""
+
+#: includes/Pro/WholesaleDashboard.php:51
+msgid "Wholesale Portal"
+msgstr ""
+
+#: includes/Pro/WholesaleDashboard.php:104
+msgid "Order not found."
+msgstr ""
+
+#: includes/Pro/WholesaleDashboard.php:181
+msgid "None of the items from this order are available right now."
+msgstr ""
+
+#. translators: 1: number of line items, 2: order number
+#: includes/Pro/WholesaleDashboard.php:188
+#, php-format
+msgid "Added %1$d line item from order #%2$s to your cart."
+msgid_plural "Added %1$d line items from order #%2$s to your cart."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: comma-separated product names
+#: includes/Pro/WholesaleDashboard.php:194
+#, php-format
+msgid "Not available: %s."
+msgstr ""
+
+#: includes/Pro/WholesaleDashboard.php:197
+msgid "Some items are below their wholesale minimum; adjust quantities in the cart before checkout."
+msgstr ""
+
+#: includes/Pro/WholesaleDashboard.php:212
+#: templates/myaccount-wholesale.php:182
+msgid "Reorder"
+msgstr ""
+
+#: includes/Pro/WholesaleDashboard.php:232
+#: templates/myaccount-wholesale.php:36
+msgid "This order could not be added to your cart."
+msgstr ""
+
+#: includes/Pro/WholesaleDashboard.php:264
+msgid "No application"
+msgstr ""
+
+#: includes/Settings.php:29
+msgid "Wholesale"
+msgstr ""
+
+#: includes/Settings.php:48
+msgid "Tax / VAT ID"
+msgstr ""
+
+#: includes/Setup.php:223
+#: templates/wholesale-catalog-pattern.php:23
+#: build/admin/index.js:59
+#: build/settings-pro/index.js:1
+msgid "Wholesale catalogue"
+msgstr ""
+
+#: includes/Setup.php:224
+msgid "Product list with a wholesale order grid on every row."
+msgstr ""
+
+#: includes/Setup.php:236
+msgid "B2B product data"
+msgstr ""
+
+#. translators: %s: product SKU
+#: includes/Setup.php:277
+#, php-format
+msgid "SKU: %s"
+msgstr ""
+
+#: includes/Setup.php:281
+#: templates/blocks/order-grid.php:127
+msgid "Out of stock"
+msgstr ""
+
+#: includes/Setup.php:284
+msgid "Available on backorder"
+msgstr ""
+
+#. translators: %d: units in stock
+#: includes/Setup.php:289
+#, php-format
+msgid "%d in stock"
+msgid_plural "%d in stock"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Setup.php:290
+msgid "In stock"
+msgstr ""
+
+#. translators: %d: minimum order quantity
+#: includes/Setup.php:295
+#, php-format
+msgid "Minimum order: %d units"
+msgstr ""
+
+#: templates/blocks/application-form.php:25
+msgid "Apply for a wholesale account"
+msgstr ""
+
+#: templates/blocks/application-form.php:27
+msgid "Approved trade customers see wholesale prices across the store and can place bulk orders quickly."
+msgstr ""
+
+#: templates/blocks/application-form.php:34
+msgid "Trade prices across the store"
+msgstr ""
+
+#: templates/blocks/application-form.php:34
+msgid "Your wholesale price shows on every product, in the cart and at checkout."
+msgstr ""
+
+#: templates/blocks/application-form.php:38
+msgid "Fast bulk ordering"
+msgstr ""
+
+#: templates/blocks/application-form.php:40
+msgid "Order every size in one table, or paste SKUs from your spreadsheet."
+msgstr ""
+
+#: templates/blocks/application-form.php:42
+msgid "Order every size of a product in one table."
+msgstr ""
+
+#: templates/blocks/application-form.php:50
+msgid "One-click reorder"
+msgstr ""
+
+#: templates/blocks/application-form.php:50
+msgid "Repeat a past order from your account in seconds."
+msgstr ""
+
+#: templates/blocks/application-form.php:56
+msgid "Send your business details"
+msgstr ""
+
+#: templates/blocks/application-form.php:57
+msgid "We review your application"
+msgstr ""
+
+#: templates/blocks/application-form.php:58
+msgid "Log in and order at trade prices"
+msgstr ""
+
+#. translators: 1: tier name, 2: discount percentage
+#: templates/blocks/application-form.php:70
+#, php-format
+msgid "%1$s: %2$d%% off"
+msgstr ""
+
+#: templates/blocks/application-form.php:87
+msgid "Your wholesale application"
+msgstr ""
+
+#: templates/blocks/application-form.php:98
+msgid "Go to the wholesale catalogue"
+msgstr ""
+
+#: templates/blocks/application-form.php:103
+msgid "Your business details"
+msgstr ""
+
+#: templates/blocks/application-form.php:106
+msgid "Application received"
+msgstr ""
+
+#: templates/blocks/application-form.php:124
+msgid "Company name *"
+msgstr ""
+
+#: templates/blocks/application-form.php:131
+msgid "Company name"
+msgstr ""
+
+#: templates/blocks/application-form.php:153
+msgid "Business email *"
+msgstr ""
+
+#: templates/blocks/application-form.php:166
+msgid "Password (at least 8 characters) *"
+msgstr ""
+
+#: templates/blocks/application-form.php:182
+msgid "Leave this field empty"
+msgstr ""
+
+#: templates/blocks/application-form.php:198
+msgid "Submit application"
+msgstr ""
+
+#: templates/blocks/application-form.php:199
+msgid "Submitting…"
+msgstr ""
+
+#: templates/blocks/order-grid.php:29
+msgid "Trade price: apply for an account"
+msgstr ""
+
+#: templates/blocks/order-grid.php:29
+#: templates/blocks/order-grid.php:42
+msgid "Log in for trade prices"
+msgstr ""
+
+#: templates/blocks/order-grid.php:38
+msgid "Buying for your business?"
+msgstr ""
+
+#: templates/blocks/order-grid.php:39
+msgid "Approved trade accounts get wholesale prices and bulk ordering."
+msgstr ""
+
+#: templates/blocks/order-grid.php:42
+msgid "Apply for trade pricing"
+msgstr ""
+
+#: templates/blocks/order-grid.php:47
+#: templates/blocks/order-grid.php:70
+msgid "Wholesale order"
+msgstr ""
+
+#. translators: %d: minimum order quantity
+#: templates/blocks/order-grid.php:52
+#, php-format
+msgid "Minimum %d units"
+msgstr ""
+
+#: templates/blocks/order-grid.php:72
+msgid "Option"
+msgstr ""
+
+#: templates/blocks/order-grid.php:73
+msgid "Your price"
+msgstr ""
+
+#: templates/blocks/order-grid.php:74
+#: templates/blocks/order-grid.php:102
+#: templates/blocks/sku-importer.php:105
+#: templates/blocks/sku-importer.php:133
+msgid "Quantity"
+msgstr ""
+
+#: templates/blocks/order-grid.php:75
+#: templates/blocks/sku-importer.php:106
+#: templates/myaccount-wholesale.php:150
+msgid "Total"
+msgstr ""
+
+#: templates/blocks/order-grid.php:95
+msgid "Decrease quantity"
+msgstr ""
+
+#: templates/blocks/order-grid.php:113
+msgid "Increase quantity"
+msgstr ""
+
+#: templates/blocks/order-grid.php:140
+msgid "Fill to minimum"
+msgstr ""
+
+#: templates/blocks/order-grid.php:147
+msgid "Subtotal"
+msgstr ""
+
+#: templates/blocks/order-grid.php:156
+#: build/settings-pro/index.js:1
+msgid "Add to cart"
+msgstr ""
+
+#: templates/blocks/order-grid.php:157
+#: templates/blocks/sku-importer.php:166
+#: templates/myaccount-wholesale.php:185
+msgid "Adding…"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:29
+msgid "Order by SKU"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:30
+msgid "Paste SKUs and quantities, or upload your order spreadsheet as CSV. You can check every line before it goes in the cart."
+msgstr ""
+
+#: templates/blocks/sku-importer.php:34
+msgid "CSV template"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:42
+msgid "Upload CSV"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:50
+msgid "Loaded file:"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:51
+msgid "Remove file"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:57
+msgid "SKU and quantity list"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:58
+msgid ""
+"SKU-100, 24\n"
+"SKU-205 x 10\n"
+"…or drop a CSV file here"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:66
+msgid "lines found"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:76
+msgid "Clear"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:85
+msgid "Review order"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:86
+msgid "Checking…"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:95
+msgid "ready"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:97
+msgid "need a look"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:101
+msgid "Order lines"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:104
+msgid "Unit price"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:107
+#: build/settings-pro/index.js:1
+#: build/settings-pro/index.js:2
+msgid "Remove"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:120
+msgid "Choose an option…"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:141
+msgid "Remove line"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:149
+msgid "Edit list"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:154
+msgid "Download lines to fix"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:157
+msgid "Estimated total"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:187
+msgid "View cart"
+msgstr ""
+
+#: templates/blocks/sku-importer.php:199
+msgid "The following SKUs could not be added:"
+msgstr ""
+
+#: templates/myaccount-wholesale.php:45
+#: build/admin/index.js:62
+msgid "Company"
+msgstr ""
+
+#. translators: 1: tier name, 2: discount percentage
+#: templates/myaccount-wholesale.php:65
+#: build/admin/index.js:62
+#, php-format,js-format
+msgid "%1$s (%2$d%% off)"
+msgstr ""
+
+#: templates/myaccount-wholesale.php:73
+#: templates/myaccount-wholesale.php:140
+msgid "Open the wholesale catalogue"
+msgstr ""
+
+#. translators: %s: year
+#: templates/myaccount-wholesale.php:82
+#, php-format
+msgid "Spent in %s"
+msgstr ""
+
+#: templates/myaccount-wholesale.php:87
+msgid "Saved with wholesale prices"
+msgstr ""
+
+#: templates/myaccount-wholesale.php:92
+msgid "Orders this year"
+msgstr ""
+
+#: templates/myaccount-wholesale.php:100
+msgid "Buy again"
+msgstr ""
+
+#. translators: %d: units ordered
+#: templates/myaccount-wholesale.php:108
+#, php-format
+msgid "%d unit ordered"
+msgid_plural "%d units ordered"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/myaccount-wholesale.php:129
+#: templates/wholesale-catalog-pattern.php:44
+#: build/settings-pro/index.js:1
+msgid "Go to checkout"
+msgstr ""
+
+#: templates/myaccount-wholesale.php:134
+msgid "Recent orders"
+msgstr ""
+
+#: templates/myaccount-wholesale.php:138
+msgid "You have not placed any orders yet."
+msgstr ""
+
+#: templates/myaccount-wholesale.php:147
+msgid "Order #"
+msgstr ""
+
+#: templates/myaccount-wholesale.php:148
+msgid "Date"
+msgstr ""
+
+#: templates/myaccount-wholesale.php:149
+msgid "Items"
+msgstr ""
+
+#: templates/myaccount-wholesale.php:151
+#: build/admin/index.js:62
+msgid "Status"
+msgstr ""
+
+#: templates/myaccount-wholesale.php:152
+msgid "Action"
+msgstr ""
+
+#: templates/myaccount-wholesale.php:170
+#: build/editor/product-moq.js:1
+msgid "units"
+msgstr ""
+
+#: templates/myaccount-wholesale.php:198
+msgid "View all orders"
+msgstr ""
+
+#: templates/wholesale-catalog-pattern.php:33
+msgid "Units in cart:"
+msgstr ""
+
+#: templates/wholesale-catalog-pattern.php:36
+msgid "Subtotal:"
+msgstr ""
+
+#: templates/wholesale-catalog-pattern.php:62
+msgid "Categories"
+msgstr ""
+
+#. translators: %s: field label
+#: build/admin/index.js:59
+msgid "Pricing tiers"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Applications"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Storefront"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Data"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Pro"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Badge colour"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Settings sections"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Each approved account belongs to one tier. Its discount applies to every product unless the product or its category has its own wholesale price."
+msgstr ""
+
+#: build/admin/index.js:59
+#: build/settings-pro/index.js:2
+msgid "New tier"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Name"
+msgstr ""
+
+#: build/admin/index.js:59
+#: build/admin/index.js:62
+msgid "Discount"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Colour"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Remove tier"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Add tier"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Want to add more tiers for different customers?"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Every approved account gets this tier. Want Silver, Gold and Platinum prices for different customers?"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Multiple tiers come with Ekmusta Pro"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Tier for new accounts"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Discount is calculated from"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "A wholesale buyer never pays more than the current retail price."
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "The regular price"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "The current price (including sales)"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Store-wide minimum order (units)"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "For products without their own minimum. 1 means no minimum."
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "More with Ekmusta Pro"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Ekmusta Pro is a separate plugin. It adds more pricing tiers, volume and category pricing, tax-exempt tiers, payment and shipping rules per tier, quick order by SKU or CSV, catalogue import and export, a buyer dashboard with reorder, and your own brand colours."
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "See Ekmusta Pro"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "How new wholesale applications are handled."
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Label for the tax ID field"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Approve new applications automatically"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Anyone who applies gets wholesale prices straight away. Leave off to review each application."
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Wholesale pages and what shoppers see."
+msgstr ""
+
+#: build/admin/index.js:59
+#: build/admin/index.js:66
+msgid "Wholesale catalogue page"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Linked from the account area and approval emails."
+msgstr ""
+
+#: build/admin/index.js:59
+#: build/admin/index.js:66
+msgid "Application page"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "The page with the wholesale application form."
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Show the order grid on product pages"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Invite other shoppers to apply on product pages"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "A short banner with a link to the application page."
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Hide prices from visitors who are not logged in"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Visitors see \"Log in to see prices\" and cannot add to cart."
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Catalogue bar"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "The bar at the top of the wholesale catalogue. Choose what it shows."
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Title"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Search box"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Units in cart and subtotal"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Quick order button"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Opens Order by SKU in a popup. Needs the Quick-Order Importer block on the page."
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Go to checkout button"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr ""
+
+#: build/admin/index.js:59
+msgid "Off by default, so reinstalling keeps your tiers, prices and accounts."
+msgstr ""
+
+#. translators: %s: error message
+#: build/admin/index.js:60
+#, js-format
+msgid "Not saved: %s"
+msgstr ""
+
+#: build/admin/index.js:60
+msgid "You have unsaved changes"
+msgstr ""
+
+#: build/admin/index.js:60
+msgid "✓ Settings saved"
+msgstr ""
+
+#: build/admin/index.js:60
+msgid "All changes saved"
+msgstr ""
+
+#: build/admin/index.js:60
+msgid "Save settings"
+msgstr ""
+
+#: build/admin/index.js:60
+msgid "Rejected"
+msgstr ""
+
+#: build/admin/index.js:62
+msgid "Email"
+msgstr ""
+
+#: build/admin/index.js:62
+msgid "Tax ID"
+msgstr ""
+
+#: build/admin/index.js:62
+msgid "Approve"
+msgstr ""
+
+#: build/admin/index.js:62
+msgid "Accounts approved."
+msgstr ""
+
+#: build/admin/index.js:62
+msgid "Change pricing tier"
+msgstr ""
+
+#: build/admin/index.js:62
+msgid "Reject or revoke"
+msgstr ""
+
+#: build/admin/index.js:62
+msgid "Wholesale access removed."
+msgstr ""
+
+#: build/admin/index.js:62
+msgid "— Not set —"
+msgstr ""
+
+#: build/admin/index.js:62
+msgid "Wholesale accounts, tier pricing and minimum order quantities."
+msgstr ""
+
+#: build/admin/index.js:62
+msgid "View Wholesale Portal ↗"
+msgstr ""
+
+#: build/admin/index.js:62
+msgid "Registration Form ↗"
+msgstr ""
+
+#: build/admin/index.js:62
+msgid "Wholesale revenue"
+msgstr ""
+
+#: build/admin/index.js:62
+#: build/admin/index.js:63
+msgid "Last 30 days"
+msgstr ""
+
+#: build/admin/index.js:62
+msgid "Wholesale orders"
+msgstr ""
+
+#. translators: %s: average order value
+#: build/admin/index.js:63
+#, js-format
+msgid "Average %s · last 30 days"
+msgstr ""
+
+#: build/admin/index.js:63
+msgid "Active buyers"
+msgstr ""
+
+#. translators: %s: company name
+#: build/admin/index.js:64
+#, js-format
+msgid "Top buyer: %s"
+msgstr ""
+
+#. translators: %d: number of tiers
+#: build/admin/index.js:65
+#, js-format
+msgid "Across %d pricing tiers"
+msgstr ""
+
+#: build/admin/index.js:65
+msgid "Waiting for approval"
+msgstr ""
+
+#: build/admin/index.js:65
+msgid "Review applications →"
+msgstr ""
+
+#: build/admin/index.js:65
+msgid "All caught up"
+msgstr ""
+
+#: build/admin/index.js:65
+msgid "Accounts"
+msgstr ""
+
+#: build/admin/index.js:65
+#: build/admin/index.js:66
+msgid "Setup guide"
+msgstr ""
+
+#: build/admin/index.js:65
+msgid "Wholesale accounts"
+msgstr ""
+
+#: build/admin/index.js:65
+msgid "Refresh"
+msgstr ""
+
+#. translators: %d: number of accounts shown
+#: build/admin/index.js:66
+#, js-format
+msgid "Showing the %d most recent accounts."
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "Settings saved."
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "Step 1"
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "Create a page, add the \"B2B Wholesale Registration Form\" block, then choose that page under Settings → Storefront."
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "Step 2"
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "Create a page and insert the \"Wholesale catalogue\" pattern. Add the \"SKU Importer\" block for quick ordering by SKU. Choose the page under Settings → Storefront."
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "Create a page and insert the \"Wholesale catalogue\" pattern. Choose the page under Settings → Storefront."
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "Step 3"
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "Prices and minimums"
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "Set tier discounts under Settings. On each product you can add a fixed wholesale price per tier and a minimum order quantity."
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "Step 4"
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "Approve accounts"
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "New applications appear under Accounts. Approved buyers see wholesale prices everywhere and get a Wholesale tab in My Account."
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "New applications appear under Accounts. Approved buyers see wholesale prices everywhere in your store."
+msgstr ""
+
+#: build/admin/index.js:66
+msgid "Open My Account"
+msgstr ""
+
+#. translators: %s: company name
+#: build/admin/index.js:67
+#, js-format
+msgid "Pricing tier for %s"
+msgstr ""
+
+#: build/admin/index.js:67
+msgid "Cancel"
+msgstr ""
+
+#: build/admin/index.js:67
+msgid "Pricing tier updated."
+msgstr ""
+
+#: build/admin/index.js:67
+msgid "Save"
+msgstr ""
+
+#: build/catalog/index.js:1
+msgid "Export"
+msgstr ""
+
+#: build/catalog/index.js:1
+msgid "Download every product and option with its SKU, regular and sale price, stock, minimum order and a price column for each tier. Edit it in Excel or Google Sheets, then import it below."
+msgstr ""
+
+#. translators: 1: page done, 2: total pages
+#: build/catalog/index.js:2
+#, js-format
+msgid "Reading products… %1$d of %2$d"
+msgstr ""
+
+#. translators: %d: number of rows exported
+#: build/catalog/index.js:3
+#, js-format
+msgid "%d row exported."
+msgid_plural "%d rows exported."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/catalog/index.js:3
+msgid "The export failed."
+msgstr ""
+
+#: build/catalog/index.js:3
+msgid "Download catalogue CSV"
+msgstr ""
+
+#: build/catalog/index.js:3
+msgid "Will change"
+msgstr ""
+
+#: build/catalog/index.js:3
+msgid "Partly"
+msgstr ""
+
+#: build/catalog/index.js:3
+msgid "No change"
+msgstr ""
+
+#: build/catalog/index.js:3
+msgid "Problem"
+msgstr ""
+
+#: build/catalog/index.js:3
+msgid "Save the spreadsheet as CSV first (File → Save as → CSV UTF-8), then choose that file."
+msgstr ""
+
+#: build/catalog/index.js:3
+msgid "The file needs a header row and at least one product row."
+msgstr ""
+
+#. translators: 1: rows done, 2: total rows
+#: build/catalog/index.js:4
+#, js-format
+msgid "Checking… %1$d of %2$d rows"
+msgstr ""
+
+#: build/catalog/index.js:4
+#, js-format
+msgid "Saving… %1$d of %2$d rows"
+msgstr ""
+
+#: build/catalog/index.js:4
+msgid "The import stopped."
+msgstr ""
+
+#: build/catalog/index.js:4
+msgid "Rows before this point were saved. Run the check again to see what is left."
+msgstr ""
+
+#: build/catalog/index.js:4
+msgid "Import"
+msgstr ""
+
+#: build/catalog/index.js:4
+msgid "Products are matched by SKU. An empty cell leaves that value as it is; a dash (-) removes it. Nothing is saved until you have checked the changes."
+msgstr ""
+
+#: build/catalog/index.js:4
+msgid "Choose a CSV file or drop it here"
+msgstr ""
+
+#. translators: %d: number of rows in the file
+#: build/catalog/index.js:5
+#, js-format
+msgid "%d row in the file"
+msgid_plural "%d rows in the file"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/catalog/index.js:5
+msgid "Comma, semicolon or tab separated. The first row must be column names."
+msgstr ""
+
+#: build/catalog/index.js:5
+msgid "1. Match the columns"
+msgstr ""
+
+#: build/catalog/index.js:5
+#, js-format
+msgid "Column %d"
+msgstr ""
+
+#: build/catalog/index.js:5
+msgid "Ignore this column"
+msgstr ""
+
+#: build/catalog/index.js:5
+msgid "Choose which column holds the SKU."
+msgstr ""
+
+#: build/catalog/index.js:5
+msgid "2. Check, then save"
+msgstr ""
+
+#: build/catalog/index.js:5
+msgid "Check changes"
+msgstr ""
+
+#. translators: %d: number of products to update
+#: build/catalog/index.js:6
+#, js-format
+msgid "Save changes to %d product"
+msgid_plural "Save changes to %d products"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of products updated
+#: build/catalog/index.js:7
+#, js-format
+msgid "Saved. %d product updated."
+msgid_plural "Saved. %d products updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of products that will change
+#: build/catalog/index.js:8
+#, js-format
+msgid "Nothing saved yet. %d product will change."
+msgid_plural "Nothing saved yet. %d products will change."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of products already up to date
+#: build/catalog/index.js:9
+#, js-format
+msgid "%d is already up to date."
+msgid_plural "%d are already up to date."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of rows with problems
+#: build/catalog/index.js:10
+#, js-format
+msgid "%d row has a problem."
+msgid_plural "%d rows have problems."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/catalog/index.js:10
+msgid "Hide rows with no change"
+msgstr ""
+
+#: build/catalog/index.js:10
+msgid "Download problem rows"
+msgstr ""
+
+#: build/catalog/index.js:10
+msgid "Result"
+msgstr ""
+
+#: build/catalog/index.js:10
+msgid "Changes"
+msgstr ""
+
+#: build/catalog/index.js:10
+msgid "Saved"
+msgstr ""
+
+#: build/catalog/index.js:10
+msgid "removed"
+msgstr ""
+
+#: build/catalog/index.js:10
+msgid "Showing the first 300 rows."
+msgstr ""
+
+#: build/catalog/index.js:10
+msgid "Import / export"
+msgstr ""
+
+#: build/editor/product-moq.js:1
+msgid "B2B Wholesale Rules"
+msgstr ""
+
+#: build/editor/product-moq.js:1
+msgid "Minimum Order Quantity (MOQ)"
+msgstr ""
+
+#: build/editor/product-moq.js:1
+msgid "Wholesale buyers must order at least this many total units (across variations) before adding to cart."
+msgstr ""
+
+#: build/editor/product-moq.js:1
+msgid "Enforced MOQ:"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "Preview"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "Disabled in WooCommerce"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "Who can use it"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "Everyone"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "Wholesale buyers only"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "Retail customers only"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "Tiers"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "All tiers"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "Reward bigger orders: an extra discount off the wholesale price once a buyer orders enough units of a product. All sizes and colours of a product count together."
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "From quantity"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "Extra discount"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "Products"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "All products"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "No volume discounts yet"
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "For example: 50+ units get an extra 5% off, 200+ units an extra 10%."
+msgstr ""
+
+#: build/settings-pro/index.js:1
+msgid "Add volume discount"
+msgstr ""
+
+#. translators: 1: tier name, 2: currency, 3: units, 4: discount
+#: build/settings-pro/index.js:2
+#, js-format
+msgid "Example: a %1$s buyer pays %2$s9.00 instead of %2$s10.00 per unit when ordering %3$d or more units (%4$s%% extra off)."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Category pricing"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Give a tier a different discount in some categories, for example less on low-margin electronics. Leave a box empty to use the tier's normal discount. A fixed price on a product always wins."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Category"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Choose a category"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Every category uses the tier discounts"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Add a category to set different discounts for it."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Add category"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "If a product is in more than one of these categories, the first matching row is used."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Tax, payment & shipping"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Decide which customers pay tax and which payment and shipping methods they see at checkout."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Tax-exempt tiers"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Approved buyers in these tiers are charged no tax, for example resellers with an exemption certificate."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Payment methods"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "No payment methods are enabled in WooCommerce."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Shipping methods"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "No shipping methods found."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Tip: offer \"Invoice / bank transfer\" to wholesale buyers only, and keep card payments for everyone."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Buyer account"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "The Wholesale tab and order history in My Account."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Recent orders on the Wholesale tab"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Older orders are one click away through \"View all orders\"."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Reorder button in My Account → Orders"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Approved buyers can put a past order back in the cart from the full order list."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Appearance"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Colours for Ekmusta's buttons and the wholesale catalogue. Text colour is picked automatically so it stays readable."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Button colour"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Theme"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Custom colour"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Custom"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Choose \"Theme\" to follow your theme's brand colour."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Following your theme's brand colour."
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Catalogue header"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Dark"
+msgstr ""
+
+#: build/settings-pro/index.js:2
+msgid "Light"
+msgstr ""
+
+#: build/account/block.json
+msgctxt "block title"
+msgid "B2B Wholesale Account Portal"
+msgstr ""
+
+#: build/blocks/sku-importer/block.json
+msgctxt "block title"
+msgid "B2B SKU & CSV Quick-Order Importer"
+msgstr ""
+
+#: build/blocks/sku-importer/block.json
+msgctxt "block description"
+msgid "Bulk import SKUs and quantities via paste or CSV upload to populate the wholesale cart in one click."
+msgstr ""
+
+#: build/blocks/wholesale-matrix/block.json
+msgctxt "block title"
+msgid "Wholesale Ordering Matrix"
+msgstr ""
+
+#: build/blocks/wholesale-registration/block.json
+msgctxt "block title"
+msgid "B2B Wholesale Registration Form"
+msgstr ""
+
+#: build/blocks/wholesale-registration/block.json
+msgctxt "block description"
+msgid "Interactive B2B application form collecting Company Name and VAT/PAN Tax ID with zero page reloads."
+msgstr ""

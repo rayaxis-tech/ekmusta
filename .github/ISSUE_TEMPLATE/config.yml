@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help using Ekmusta
+    url: https://wordpress.org/support/plugin/ekmusta/
+    about: Questions about setting up or using the plugin go to the WordPress.org forum.
+  - name: Ekmusta Pro support
+    url: https://ekmusta.com
+    about: Pro customers get support through ekmusta.com.

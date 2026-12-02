@@ -1,0 +1,286 @@
+@use "../tokens" as *;
+
+.ekmusta-registration-showcase {
+	@include ekmusta-tokens;
+	@include ekmusta-button;
+
+	container-type: inline-size;
+	width: 100%;
+
+	.ekmusta-registration-grid {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+		gap: 40px;
+		align-items: start;
+	}
+
+	/* Left: why apply */
+	.ekmusta-registration-benefits {
+		padding-top: 8px;
+
+		h2 {
+			margin: 0 0 10px;
+			font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+			line-height: 1.15;
+			letter-spacing: -0.02em;
+			color: var(--ekmusta-ink);
+		}
+	}
+
+	.ekmusta-benefits-lead {
+		margin: 0 0 26px;
+		color: var(--ekmusta-ink-2);
+		font-size: 1.02rem;
+	}
+
+	.ekmusta-benefit-list {
+		list-style: none;
+		margin: 0 0 28px;
+		padding: 0;
+		display: grid;
+		gap: 18px;
+
+		li {
+			display: flex;
+			gap: 14px;
+			margin: 0;
+		}
+
+		strong {
+			display: block;
+			color: var(--ekmusta-ink);
+			font-size: 0.98rem;
+			margin-bottom: 2px;
+		}
+
+		span:last-child {
+			color: var(--ekmusta-ink-2);
+			font-size: 0.92rem;
+		}
+	}
+
+	.ekmusta-benefit-icon {
+		flex: 0 0 40px;
+		height: 40px;
+		border-radius: 11px;
+		display: grid;
+		place-items: center;
+		background: var(--ekmusta-accent-soft);
+		color: var(--ekmusta-accent);
+
+		svg {
+			width: 20px;
+			height: 20px;
+		}
+	}
+
+	.ekmusta-steps {
+		counter-reset: step;
+		list-style: none;
+		margin: 0;
+		padding: 18px 20px;
+		display: grid;
+		gap: 10px;
+		border: 1px solid var(--ekmusta-line);
+		border-radius: var(--ekmusta-radius);
+		background: var(--ekmusta-soft);
+
+		li {
+			counter-increment: step;
+			display: flex;
+			align-items: center;
+			gap: 12px;
+			margin: 0;
+			color: var(--ekmusta-ink-2);
+			font-size: 0.92rem;
+
+			&::before {
+				content: counter(step);
+				flex: 0 0 26px;
+				height: 26px;
+				border-radius: 50%;
+				display: grid;
+				place-items: center;
+				background: var(--ekmusta-accent);
+				color: var(--ekmusta-accent-ink);
+				font-weight: 700;
+				font-size: 0.8rem;
+			}
+		}
+	}
+
+	.ekmusta-tier-pill-preview-list {
+		display: grid;
+		gap: 10px;
+		margin-top: 22px;
+	}
+
+	.ekmusta-tier-pill-preview-item {
+		display: flex;
+		gap: 10px;
+		align-items: baseline;
+		color: var(--ekmusta-ink-2);
+		font-size: 0.92rem;
+
+		span {
+			display: block;
+			color: var(--ekmusta-muted);
+		}
+	}
+
+	.ekmusta-tier-pill-dot {
+		width: 10px;
+		height: 10px;
+		border-radius: 50%;
+		flex: 0 0 10px;
+		background: #94a3b8;
+
+		&--amber { background: #f59e0b; }
+		&--purple { background: #8b5cf6; }
+		&--blue { background: #3b82f6; }
+		&--emerald { background: #10b981; }
+		&--rose { background: #f43f5e; }
+	}
+
+	/* Right: the form card */
+	.ekmusta-registration-card {
+		padding: 28px;
+		background: var(--ekmusta-surface);
+		border: 1px solid var(--ekmusta-line);
+		border-radius: var(--ekmusta-radius);
+		box-shadow: var(--ekmusta-shadow);
+	}
+
+	.ekmusta-form-heading {
+		margin: 0 0 18px;
+		font-size: 1.15rem;
+		color: var(--ekmusta-ink);
+	}
+
+	.ekmusta-registration-form {
+		display: grid;
+		gap: 16px;
+	}
+
+	.ekmusta-field-group {
+		display: grid;
+		gap: 6px;
+
+		label {
+			font-weight: 600;
+			font-size: 0.88rem;
+			color: var(--ekmusta-ink);
+		}
+
+		input {
+			width: 100%;
+			min-height: 46px;
+			padding: 10px 14px !important;
+			border: 1px solid var(--ekmusta-line) !important;
+			border-radius: var(--ekmusta-radius-sm) !important;
+			background: var(--ekmusta-surface) !important;
+			color: var(--ekmusta-ink);
+			font: inherit;
+			box-shadow: none !important;
+			transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+			&:focus {
+				outline: none;
+				border-color: var(--ekmusta-accent) !important;
+				box-shadow: 0 0 0 3px color-mix(in srgb, var(--ekmusta-accent) 18%, transparent) !important;
+			}
+		}
+	}
+
+	.ekmusta-submit-button {
+		width: 100%;
+		min-height: 48px;
+		margin-top: 4px;
+		font-size: 1rem;
+	}
+
+	.ekmusta-alert {
+		padding: 12px 14px;
+		border-radius: var(--ekmusta-radius-sm);
+		font-size: 0.92rem;
+
+		h4 {
+			margin: 0 0 4px;
+			font-size: 1rem;
+		}
+
+		p {
+			margin: 0;
+		}
+
+		&--error {
+			background: #fef2f2;
+			color: var(--ekmusta-bad);
+		}
+
+		&--success {
+			background: var(--ekmusta-good-soft);
+			color: var(--ekmusta-good);
+		}
+	}
+
+	.ekmusta-registration-status-banner {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+		padding: 16px;
+		border-radius: var(--ekmusta-radius-sm);
+		background: var(--ekmusta-soft);
+		border: 1px solid var(--ekmusta-line);
+
+		strong {
+			display: block;
+			color: var(--ekmusta-ink);
+		}
+	}
+
+	.ekmusta-status-caption {
+		display: block;
+		font-size: 0.75rem;
+		font-weight: 700;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		color: var(--ekmusta-muted);
+	}
+
+	.ekmusta-status-pill {
+		display: inline-block;
+		padding: 3px 10px;
+		border-radius: 999px;
+		font-size: 0.78rem;
+		font-weight: 700;
+		background: #fef3c7;
+		color: #92400e;
+
+		&--approved {
+			background: var(--ekmusta-good-soft);
+			color: var(--ekmusta-good);
+		}
+
+		&--rejected {
+			background: #fee2e2;
+			color: var(--ekmusta-bad);
+		}
+	}
+
+	.ekmusta-registration-next {
+		margin: 16px 0 0;
+	}
+
+	@container (max-width: 760px) {
+		.ekmusta-registration-grid {
+			grid-template-columns: minmax(0, 1fr);
+			gap: 28px;
+		}
+
+		.ekmusta-registration-card {
+			padding: 22px;
+		}
+	}
+}

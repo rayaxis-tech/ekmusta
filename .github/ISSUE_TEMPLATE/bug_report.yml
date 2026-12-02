@@ -1,0 +1,44 @@
+name: Bug report
+description: Something in Ekmusta (free) does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Security problem? Do not post it here. See SECURITY.md.
+        Using Ekmusta Pro? Contact support through your account at ekmusta.com instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: Ekmusta 1.0.0, WordPress 6.9, WooCommerce 10.2, PHP 8.3
+    validations:
+      required: true
+  - type: input
+    id: theme
+    attributes:
+      label: Theme
+      placeholder: Twenty Twenty-Five
+  - type: textarea
+    id: logs
+    attributes:
+      label: Errors or logs
+      description: PHP errors, browser console errors or screenshots.
+      render: text

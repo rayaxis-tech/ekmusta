@@ -1,0 +1,83 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  no-pro-code:
+    name: Free edition only (no Pro code)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail if any Pro-only path is present
+        run: |
+          # Paths from the @fs_premium_only header in ekmusta.php. Ekmusta Pro is
+          # never published in this repository.
+          paths=$(grep -m1 '@fs_premium_only' ekmusta.php | sed 's/.*@fs_premium_only//' | tr ',' '\n' | sed 's/^ *//;s/ *$//')
+          found=0
+          for p in $paths; do
+            if [ -e ".$p" ]; then echo "::error::Pro-only path found: $p"; found=1; fi
+          done
+          if find . -path ./node_modules -prune -o -name '*__premium_only*' -print | grep -q .; then
+            echo "::error::__premium_only file found"; found=1
+          fi
+          if grep -q "'is_premium' *=> *true" includes/Licensing.php; then
+            echo "::error::includes/Licensing.php must set is_premium to false"; found=1
+          fi
+          exit $found
+
+  php-lint:
+    name: PHP ${{ matrix.php }} syntax
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        php: ['8.1', '8.2', '8.3', '8.4']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+      - name: Lint
+        run: find . -name '*.php' -not -path './vendor/*' -not -path './node_modules/*' -print0 | xargs -0 -n1 php -l > /dev/null
+
+  build:
+    name: JS build is up to date
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: build/ matches src/
+        run: |
+          if ! git diff --quiet -- build; then
+            echo "::error::build/ is out of date. Run npm run build and commit the result."
+            git diff --stat -- build
+            exit 1
+          fi
+
+  plugin-check:
+    name: WordPress Plugin Check
+    runs-on: ubuntu-latest
+    needs: no-pro-code
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ekmusta
+      - name: Copy only the files that ship
+        run: |
+          mkdir -p dist/ekmusta
+          cd ekmusta
+          cp -r assets build includes languages templates vendor ekmusta.php readme.txt LICENSE ../dist/ekmusta/
+      - uses: wordpress/plugin-check-action@v1
+        with:
+          build-dir: dist/ekmusta
