@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "ekmusta/wholesale-registration",
+  "title": "B2B Wholesale Registration Form",
+  "category": "woocommerce",
+  "icon": "businessperson",
+  "description": "Interactive B2B application form collecting Company Name and VAT/PAN Tax ID with zero page reloads.",
+  "supports": {
+    "interactivity": true,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "spacing": {
+      "padding": true,
+      "margin": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php",
+  "viewScriptModule": "file:./view.js",
+  "style": "file:./style-index.css",
+  "attributes": {
+    "showTiers": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

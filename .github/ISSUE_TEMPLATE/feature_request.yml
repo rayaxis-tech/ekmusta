@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement or a new hook for developers.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How should it work? For a new hook, give the name, the value and the arguments you need.
+    validations:
+      required: true

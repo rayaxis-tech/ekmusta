@@ -1,0 +1,38 @@
+{
+	"name": "ekmusta",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Wholesale and B2B for WooCommerce (free edition).",
+	"license": "GPL-3.0-or-later",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/rayaxis-tech/ekmusta.git"
+	},
+	"scripts": {
+		"build:blocks": "wp-scripts build --experimental-modules --webpack-src-dir=src/blocks --output-path=build/blocks",
+		"build:admin": "wp-scripts build src/admin/index.js --output-path=build/admin",
+		"build:editor": "wp-scripts build src/editor/product-moq.js --output-path=build/editor",
+		"build": "npm run build:blocks && npm run build:admin && npm run build:editor",
+		"start": "wp-scripts start --experimental-modules --webpack-src-dir=src/blocks --output-path=build/blocks",
+		"lint:js": "wp-scripts lint-js src",
+		"plugin-zip": "wp-scripts plugin-zip"
+	},
+	"files": [
+		"assets",
+		"build",
+		"includes",
+		"languages",
+		"src",
+		"templates",
+		"vendor",
+		"ekmusta.php",
+		"readme.txt",
+		"LICENSE"
+	],
+	"dependencies": {
+		"@wordpress/dataviews": "^4.0.0"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^30.0.0"
+	}
+}
